@@ -1,0 +1,12 @@
+services:
+  system-restore:
+    build: .
+    container_name: arch-restore-test
+    command: bash -c "./system-restore.sh && sleep infinity"
+    volumes:
+      - pacman-cache:/var/cache/pacman/pkg   # keep package cache for speed
+    stdin_open: true
+    tty: true
+
+volumes:
+  pacman-cache:
