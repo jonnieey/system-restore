@@ -1,0 +1,4 @@
+output
+setup_errors.log
+*.log
+*.tmp
